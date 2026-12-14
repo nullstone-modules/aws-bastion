@@ -1,3 +1,8 @@
+# 0.10.0 (Dec 14, 2026)
+* Switched `adminer` from an IAM user with access keys to an IAM role assumable by the Nullstone agent. The output is now `{ role_arn, session_duration }` and no longer sensitive.
+* Upgrading destroys the `adminer-*` IAM user and its access key.
+* Allowed the SSM session documents in the `adminer` policy in any region instead of only `us-east-1`.
+
 # 0.9.1 (Sep 21, 2026)
 * Tagged the instance root EBS volume with the workspace tags. Provider `default_tags` only reach the volume at instance creation.
 
